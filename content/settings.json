@@ -1,0 +1,21 @@
+{
+  "site_url": "https://www.ease.biz",
+  "jobs_url": "https://jobs.ease.biz",
+  "brand": "EaseBiz",
+  "legal_name": "EaseBiz HR Solutions Pvt. Ltd.",
+  "phone": "+91 81411 65000",
+  "phone_tel": "+918141165000",
+  "whatsapp": "918141165000",
+  "email": "grow@ease.biz",
+  "address": "A/811, Safal Pegasus, Opp. Venus Atlantis, Prahladnagar Road, Ahmedabad 380015",
+  "hours": "Mon – Sat, 10:00 am – 7:00 pm",
+  "booking_url": "",
+  "_booking_url_note": "Paste your Zoho Bookings / Calendly link here. If empty, 'Book a call' buttons open the contact page call form.",
+  "ga4_id": "",
+  "clarity_id": "",
+  "turnstile_sitekey": "1x00000000000000000000AA",
+  "_turnstile_note": "1x000…AA is Cloudflare's always-pass TEST key. Replace with your real site key before launch.",
+  "linkedin": "https://www.linkedin.com/company/easebiz",
+  "instagram": "https://www.instagram.com/easebiz_hr_solutions/",
+  "stats": {"clients": "750+", "retention": "85%", "since": "2002", "profiles_days": "2"}
+}
