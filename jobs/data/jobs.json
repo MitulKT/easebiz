@@ -1,0 +1,357 @@
+{
+ "sample": true,
+ "generated": "2026-10-29",
+ "jobs": [
+  {
+   "id": "EB-1042",
+   "title": "Chief Operating Officer",
+   "company_display": "Industrial automation manufacturer (confidential)",
+   "confidential": true,
+   "industry": "Industrial automation",
+   "function": "Operations",
+   "level": "CXO",
+   "location": "Ahmedabad",
+   "state": "Gujarat",
+   "work_mode": "On-site",
+   "employment_type": "Full-time",
+   "experience_min": 18,
+   "experience_max": 25,
+   "ctc_min_lpa": null,
+   "ctc_max_lpa": null,
+   "ctc_display": "Confidential",
+   "openings": 1,
+   "qualification": "B.E./B.Tech; MBA preferred",
+   "skills": [
+    "Plant operations",
+    "Supply chain",
+    "Lean manufacturing",
+    "Team building"
+   ],
+   "summary": "Lead manufacturing, supply chain and quality for a family-owned automation company preparing for international expansion.",
+   "responsibilities": [
+    "Own plant operations, supply chain and quality across two units",
+    "Build scalable processes and a second-line leadership team",
+    "Partner with the MD on expansion and capex plans"
+   ],
+   "requirements": [
+    "18+ years in engineering or automation manufacturing",
+    "Experience as plant head or operations head",
+    "Exposure to export markets or global customers"
+   ],
+   "benefits": [
+    "Leadership role with equity discussion",
+    "Relocation support"
+   ],
+   "posted": "2026-10-20",
+   "valid_through": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "id": "EB-1043",
+   "title": "Chief Financial Officer",
+   "company_display": "Mid-size pharma company (confidential)",
+   "confidential": true,
+   "industry": "Pharmaceuticals",
+   "function": "Finance",
+   "level": "CXO",
+   "location": "Ahmedabad",
+   "state": "Gujarat",
+   "work_mode": "On-site",
+   "employment_type": "Full-time",
+   "experience_min": 15,
+   "experience_max": 22,
+   "ctc_min_lpa": null,
+   "ctc_max_lpa": null,
+   "ctc_display": "Confidential",
+   "openings": 1,
+   "qualification": "Chartered Accountant",
+   "skills": [
+    "FP&A",
+    "Treasury",
+    "Taxation",
+    "Fund raising"
+   ],
+   "summary": "Head finance, treasury and compliance for a growing pharma business planning its next phase of growth.",
+   "responsibilities": [
+    "Lead FP&A, treasury, taxation and statutory compliance",
+    "Set up MIS and controls for multi-plant operations",
+    "Work with the board on funding and growth plans"
+   ],
+   "requirements": [
+    "Chartered Accountant",
+    "15+ years with at least 5 as finance head",
+    "Pharma or manufacturing experience preferred"
+   ],
+   "benefits": [
+    "Board exposure",
+    "Performance bonus"
+   ],
+   "posted": "2026-10-18",
+   "valid_through": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "id": "EB-1044",
+   "title": "Plant Head",
+   "company_display": "Auto-component manufacturer",
+   "confidential": false,
+   "industry": "Auto components",
+   "function": "Operations",
+   "level": "Senior Leadership",
+   "location": "Pune",
+   "state": "Maharashtra",
+   "work_mode": "On-site",
+   "employment_type": "Full-time",
+   "experience_min": 15,
+   "experience_max": 20,
+   "ctc_min_lpa": 40,
+   "ctc_max_lpa": 55,
+   "ctc_display": "₹40–55 LPA",
+   "openings": 1,
+   "qualification": "B.E. Mechanical / Production",
+   "skills": [
+    "IATF 16949",
+    "Plant P&L",
+    "TPM",
+    "Safety"
+   ],
+   "summary": "Run a high-volume auto-component plant serving leading OEMs.",
+   "responsibilities": [
+    "P&L ownership for the plant",
+    "Drive safety, quality and delivery metrics",
+    "Lead a team of 400+ across shifts"
+   ],
+   "requirements": [
+    "15+ years in auto components",
+    "IATF 16949 environment",
+    "Proven plant-head or deputy plant-head experience"
+   ],
+   "benefits": [
+    "Company accommodation",
+    "Annual bonus"
+   ],
+   "posted": "2026-10-16",
+   "valid_through": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "id": "EB-1045",
+   "title": "Head of Human Resources",
+   "company_display": "Engineering exporter",
+   "confidential": false,
+   "industry": "Engineering exports",
+   "function": "Human Resources",
+   "level": "Senior Leadership",
+   "location": "Rajkot",
+   "state": "Gujarat",
+   "work_mode": "On-site",
+   "employment_type": "Full-time",
+   "experience_min": 12,
+   "experience_max": 18,
+   "ctc_min_lpa": 25,
+   "ctc_max_lpa": 35,
+   "ctc_display": "₹25–35 LPA",
+   "openings": 1,
+   "qualification": "MBA / PGDM in HR",
+   "skills": [
+    "HR policies",
+    "KRAs & appraisals",
+    "Talent acquisition",
+    "Employee relations"
+   ],
+   "summary": "Build the HR function for a founder-led engineering exporter with 600+ employees.",
+   "responsibilities": [
+    "Design HR policies, KRAs and appraisal systems",
+    "Lead talent acquisition and employee relations",
+    "Partner with founders on organisation structure"
+   ],
+   "requirements": [
+    "12+ years in manufacturing HR",
+    "Experience setting up HR systems",
+    "Gujarati language skills an advantage"
+   ],
+   "benefits": [
+    "Mediclaim",
+    "Annual bonus"
+   ],
+   "posted": "2026-10-14",
+   "valid_through": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "id": "EB-1046",
+   "title": "VP – Engineering",
+   "company_display": "SaaS company (Series B)",
+   "confidential": false,
+   "industry": "SaaS",
+   "function": "Technology",
+   "level": "Senior Leadership",
+   "location": "Bengaluru",
+   "state": "Karnataka",
+   "work_mode": "Hybrid",
+   "employment_type": "Full-time",
+   "experience_min": 14,
+   "experience_max": 20,
+   "ctc_min_lpa": 80,
+   "ctc_max_lpa": 120,
+   "ctc_display": "₹80–120 LPA",
+   "openings": 1,
+   "qualification": "B.E./B.Tech in Computer Science",
+   "skills": [
+    "Engineering management",
+    "Cloud architecture",
+    "Hiring",
+    "Agile delivery"
+   ],
+   "summary": "Lead a 60-person engineering organisation through the next stage of scale.",
+   "responsibilities": [
+    "Own engineering delivery, quality and hiring",
+    "Build engineering managers and team structure",
+    "Partner with product on roadmap and architecture"
+   ],
+   "requirements": [
+    "14+ years in software, 5+ leading managers",
+    "SaaS product experience",
+    "Track record of scaling teams"
+   ],
+   "benefits": [
+    "ESOPs",
+    "Flexible work"
+   ],
+   "posted": "2026-10-12",
+   "valid_through": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "id": "EB-1047",
+   "title": "Site Leader – Global Capability Centre",
+   "company_display": "Global industrial company (confidential)",
+   "confidential": true,
+   "industry": "Industrial goods (GCC)",
+   "function": "General Management",
+   "level": "CXO",
+   "location": "Hyderabad",
+   "state": "Telangana",
+   "work_mode": "On-site",
+   "employment_type": "Full-time",
+   "experience_min": 18,
+   "experience_max": 25,
+   "ctc_min_lpa": null,
+   "ctc_max_lpa": null,
+   "ctc_display": "Confidential",
+   "openings": 1,
+   "qualification": "Graduate; MBA preferred",
+   "skills": [
+    "GCC set-up",
+    "Stakeholder management",
+    "Budgeting",
+    "Team scaling"
+   ],
+   "summary": "Set up and lead a new GCC covering engineering, finance and analytics.",
+   "responsibilities": [
+    "Build the centre's leadership team and first 150 hires",
+    "Set up governance with global headquarters",
+    "Own the centre's budget and delivery"
+   ],
+   "requirements": [
+    "18+ years, including GCC or shared-services leadership",
+    "Experience setting up a new centre",
+    "Strong stakeholder management with global teams"
+   ],
+   "benefits": [
+    "Global exposure",
+    "Relocation support"
+   ],
+   "posted": "2026-10-10",
+   "valid_through": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "id": "EB-1048",
+   "title": "Regional Sales Manager",
+   "company_display": "FMCG company",
+   "confidential": false,
+   "industry": "FMCG",
+   "function": "Sales & Marketing",
+   "level": "Mid-Senior",
+   "location": "Mumbai",
+   "state": "Maharashtra",
+   "work_mode": "Field",
+   "employment_type": "Full-time",
+   "experience_min": 8,
+   "experience_max": 12,
+   "ctc_min_lpa": 18,
+   "ctc_max_lpa": 24,
+   "ctc_display": "₹18–24 LPA",
+   "openings": 2,
+   "qualification": "Graduate; MBA preferred",
+   "skills": [
+    "Distribution",
+    "Secondary sales",
+    "Team management"
+   ],
+   "summary": "Drive distribution and secondary sales across the Mumbai and Thane region.",
+   "responsibilities": [
+    "Manage a team of area sales managers",
+    "Grow distribution and numeric reach",
+    "Own regional sales targets"
+   ],
+   "requirements": [
+    "8+ years in FMCG sales",
+    "Experience managing distributors",
+    "Mumbai market knowledge"
+   ],
+   "benefits": [
+    "Vehicle allowance",
+    "Incentives"
+   ],
+   "posted": "2026-10-08",
+   "valid_through": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "id": "EB-1049",
+   "title": "Production Engineer (multiple positions)",
+   "company_display": "Greenfield chemical plant",
+   "confidential": false,
+   "industry": "Chemicals",
+   "function": "Engineering",
+   "level": "Mid-Senior",
+   "location": "Surat",
+   "state": "Gujarat",
+   "work_mode": "On-site",
+   "employment_type": "Full-time",
+   "experience_min": 4,
+   "experience_max": 8,
+   "ctc_min_lpa": 6,
+   "ctc_max_lpa": 10,
+   "ctc_display": "₹6–10 LPA",
+   "openings": 6,
+   "qualification": "B.E./B.Tech Chemical",
+   "skills": [
+    "Commissioning",
+    "Process safety",
+    "Shift operations",
+    "DCS"
+   ],
+   "summary": "Join the commissioning team of a new chemical plant near Hazira.",
+   "responsibilities": [
+    "Support commissioning and trial runs",
+    "Run shift operations safely",
+    "Maintain process documentation"
+   ],
+   "requirements": [
+    "B.E./B.Tech Chemical",
+    "4+ years in chemical or process plants",
+    "Commissioning experience preferred"
+   ],
+   "benefits": [
+    "Transport",
+    "Canteen"
+   ],
+   "posted": "2026-10-05",
+   "valid_through": "2026-12-31",
+   "status": "open"
+  }
+ ]
+}

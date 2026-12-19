@@ -1,0 +1,29 @@
+# Old www.ease.biz URLs -> new pages. 301 = permanent, so Google moves the rankings across.
+/about-us.html                            /about/                          301
+/our-leadership.html                      /about/#partners                 301
+/life-at-easebiz.html                     /careers/                        301
+/gallery.html                             /careers/                        301
+/for-candidates.html                      https://jobs.ease.biz/           301
+/job-search2.php                          https://jobs.ease.biz/           301
+/job-search.php                           https://jobs.ease.biz/           301
+/jobs.html                                https://jobs.ease.biz/           301
+/hire-talent.html                         /contact/#brief                  301
+/our-process.html                         /how-we-work/                    301
+/our-services.html                        /                                301
+/industries.html                          /leadership-hiring/#industries   301
+/case-studies.html                        /results/                        301
+/testimonials.html                        /results/#clients                301
+/our-clients.html                         /results/#clients                301
+/check-your-hr-score.html                 /hr-health-check/                301
+/contact-us.html                          /contact/                        301
+/privacy-policy.html                      /privacy/                        301
+/executive-search-cxo-hiring.html         /leadership-hiring/#search       301
+/headhunting-for-niche-roles.html         /leadership-hiring/#headhunting  301
+/leadership-and-lateral-hiring.html       /leadership-hiring/#lateral      301
+/specialist-domain-focused-hiring.html    /leadership-hiring/#industries   301
+/bulk-and-expansion-hiring.html           /scale-up-hiring/                301
+/executive-search-ahmedabad.html          /gujarat/                        301
+
+# Earlier test-site URLs
+/hr-advisory/                             /hr-consulting/                  301
+/hr-advisory                              /hr-consulting/                  301
