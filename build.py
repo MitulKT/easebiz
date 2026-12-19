@@ -43,7 +43,9 @@ for root, _, files in os.walk(OUT):
         if STAGING:
             t = t.replace('<meta name="viewport"', '<meta name="robots" content="noindex, nofollow">\n<meta name="viewport"', 1)
             t = re.sub(r"(<body[^>]*>)", r'\1\n<div class="test-bar">%s</div>' % BAR, t, count=1)
-            t = t.replace('src="/images/', 'src="https://www.ease.biz/images/').replace("url(/images/", "url(https://www.ease.biz/images/")
+            # images not yet in the repo load from the old site
+            t = re.sub(r'(src="|url\()/images/([^")]+)',
+                       lambda m: m.group(0) if os.path.exists(os.path.join(SRC, "images", m.group(2))) else m.group(1) + "https://www.ease.biz/images/" + m.group(2), t)
         if f != "404.html" and 'name="robots" content="noindex' not in open(os.path.join(SRC, os.path.relpath(p, OUT)), encoding="utf-8").read():
             pages.append(rel)
         open(p, "w", encoding="utf-8").write(t)

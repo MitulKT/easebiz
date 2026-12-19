@@ -1,0 +1,30 @@
+name: Backup images from www.ease.biz
+
+# Runs when this file or the script changes, or by hand from the Actions tab.
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/fetch-images.yml", "tools/fetch_easebiz_images.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download every image from www.ease.biz (read-only)
+        run: python3 tools/fetch_easebiz_images.py
+      - name: Commit the images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add site/
+          if git diff --cached --quiet; then echo "No new images"; exit 0; fi
+          git commit -m "Back up $(git diff --cached --name-only | wc -l) images from www.ease.biz"
+          git push
